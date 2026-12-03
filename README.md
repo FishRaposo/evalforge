@@ -10,7 +10,7 @@ A RAG system can return a confident, well-written answer built on the wrong pass
 
 [**A real run, unedited**](https://fishraposo.github.io/evalforge-report/) — ten cases against the deterministic mock backend, including the one that fails · [Six-case walkthrough](docs/portfolio-walkthrough.md)
 
-![A gated evaluation run: summary, the failing case, and the command that produced it](docs/images/portfolio/cover.png)
+![A gated evaluation run: summary, the failing case, and the command that produced it](docs/images/portfolio/ef-01-cover.png)
 
 ## Run it in one command
 
