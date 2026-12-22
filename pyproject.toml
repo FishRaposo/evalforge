@@ -43,7 +43,7 @@ llm = [
 ]
 hf = [
     "datasets>=5.1.0",
-    "transformers>=5.22.1",
+    "transformers>=5.25.0",
     "torch>=2.15.0",
 ]
 server = [
